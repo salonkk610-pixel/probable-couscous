@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="am">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#111827">
+  <title>አቡሽ ፋሽን</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-mark">አ</div>
+      <div><strong>አቡሽ ፋሽን</strong><small>ንግድ አስተዳደር</small></div>
+    </div>
+    <nav id="mainNav"></nav>
+  </aside>
+
+  <main>
+    <header class="topbar">
+      <button class="icon-button" id="menuButton" aria-label="ምናሌ">☰</button>
+      <div>
+        <small id="todayDate"></small>
+        <strong id="pageTitle">መረጃ ሰሌዳ</strong>
+      </div>
+      <button class="icon-button" id="installButton" title="አፕ አድርግ">↓</button>
+    </header>
+    <section id="app" class="content"></section>
+  </main>
+
+  <div id="toast" class="toast"></div>
+  <script src="./app.js"></script>
+</body>
+</html>
